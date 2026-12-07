@@ -47,7 +47,21 @@ npm install
 ```
 npm run dev
 ```
-4. Open your browser at the port printed by the dev server (e.g., http://localhost:3000).
+4. Open your browser at the port printed by the dev server (e.g., http://localhost:5173).
+___
+
+## Run with Docker
+
+1. Build the image:
+```
+docker build -t book-tracker-app .
+```
+2. Start the app:
+```
+docker run --rm -p 5173:5173 book-tracker-app
+```
+3. Open http://localhost:5173.
+
 ___
 
 ## Project Structure
